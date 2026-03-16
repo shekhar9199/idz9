@@ -1,0 +1,66 @@
+Starting project at /home/runner/workspace
+React Compiler enabled
+Metro is running in CI mode, reloads are disabled. Remove CI=true to enable watch mode.
+Starting Metro Bundler
+The following packages should be updated for best compatibility with the installed expo version:
+  react-native-keyboard-controller@1.20.7 - expected version: 1.18.5
+Your project may not work correctly until you install the expected versions of the packages.
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Android node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  4.0% ( 33/166)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓░░░░░░░░░░░░░░░  7.1% ( 92/345)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓░░░░░░░░░░░░░░ 16.3% (174/431)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓░░░░░░░░░░░░░ 21.3% (225/488)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓░░░░░░░░░░░░ 31.1% (355/637)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓░░░░░░░░░░░ 32.8% (403/704)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓░░░░░░░░░░░ 32.8% (480/898)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓░░░░░░░░░░ 40.6% ( 649/1019)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓░░░░░░░░░ 45.8% ( 755/1116)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓░░░░░░░░░ 45.8% ( 881/1304)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 55.3% (1031/1387)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 65.2% (1193/1478)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 68.0% (1344/1630)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 69.2% (1382/1661)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 75.9% (1487/1707)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 86.0% (1665/1795)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 92.8% (1868/1939)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 92.8% (1910/1985)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.9% (2074/2075)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.9% (2075/2075)
+[80D[1A[0JAndroid Bundled 6449ms node_modules/expo-router/entry.js (2075 modules)
+Android node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.9% (2075/2075)
+[80D[1A[0J LOG  Push notifications disabled in Expo Go (SDK 53+)
+ WARN  [expo-av]: Expo AV has been deprecated and will be removed in SDK 54. Use the `expo-audio` and `expo-video` packages to replace the required functionality.
+ WARN  navigationBarColor value is ignored when using react-native-edge-to-edge
+ WARN  navigationBarColor value is ignored when using react-native-edge-to-edge
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  4.4% ( 44/209)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓░░░░░░░░░░░░░░ 18.0% (150/354)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓░░░░░░░░░░░░░ 22.6% (196/412)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓░░░░░░░░░░░░ 29.8% (242/443)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓░░░░░░░░░░ 38.3% (289/467)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓░░░░░░░░░ 43.8% (358/541)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓░░░░░░░░░ 43.8% (406/709)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓░░░░░░░░░ 45.9% (533/787)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓░░░░░░░░░ 45.9% (657/978)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓░░░░░░░░░ 46.4% ( 725/1064)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓░░░░░░░░░ 49.1% ( 760/1085)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 59.5% ( 904/1172)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 68.3% (1014/1227)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 71.9% (1081/1275)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 71.9% (1111/1333)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 72.2% (1143/1345)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 79.6% (1232/1381)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 79.7% (1267/1419)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 80.4% (1276/1423)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 84.2% (1381/1505)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 88.2% (1434/1527)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 93.5% (1545/1598)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 93.7% (1603/1656)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.8% (1741/1743)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.9% (1742/1743)
+[80D[1A[0JWeb node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.9% (1743/1743)
+[80D[1A[0JWeb Bundled 3241ms node_modules/expo-router/entry.js (1743 modules)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.9% (1743/1743)
+[80D[1A[0J LOG  [web] Logs will appear in the browser console

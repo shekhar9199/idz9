@@ -1,0 +1,6 @@
+Separate bank and PAN verification status displays
+
+Previously bank and PAN shared a single status card, so rejecting one
+still showed "Verification Pending" for both. Now each has its own
+independent status card (Verified/Rejected/Pending) on the bank-details
+screen.
